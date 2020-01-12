@@ -12,4 +12,13 @@ Execução:
 
 Executar comandos por tag (Via cmd, na raiz do projeto):
 
-cucumber -t "" (Executa o cadastro completo)
+cucumber -t ("@cadastrar)
+cucumber -t ("@Login)
+cucumber -t(@Pedidos)
+
+ Para executar os teste de api
+ no terminal utilize o comando  rspes - fd
+
+Decidi utilizar ruby por ser uma linguagem não compilada, e utilizei o framework capybara 
+
+
