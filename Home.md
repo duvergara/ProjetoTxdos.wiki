@@ -20,9 +20,12 @@ Executar comandos por tag (Via cmd, na raiz do projeto):
 cucumber -t ("@cadastrar)
 cucumber -t ("@Login)
 cucumber -t(@Pedidos)
-
  Para executar os teste de api
  no terminal utilize o comando  rspes - fd
+
+
+
+
 
 
 
