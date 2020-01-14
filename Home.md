@@ -1,6 +1,11 @@
-instalar Visual Studio Code **
+Utilizado a  ruby por ser uma linguagem não compilada, de simples implementação, e com isso ganhamos agilidades para desenvolver os cenarios de testes
+com utilizei o framework capybara e rspc para testes de api
+ para auxiliar na escrita dos bdd utilizamos o cucumber 
 
-Instalar o Ruby Instalar o Ruby sempre com o WebKit
+Ferramentas utilizadas
+
+Visual Studio Code **
+ Ruby com WebKit
 
 Abrir o Cmd (Em modo administrador) e executar os seguintes comandos:
 
@@ -18,7 +23,4 @@ cucumber -t(@Pedidos)
 
  Para executar os teste de api
  no terminal utilize o comando  rspes - fd
-
-Decidi utilizar ruby por ser uma linguagem não compilada, e utilizei o framework capybara 
-
 
