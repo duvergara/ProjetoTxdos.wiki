@@ -9,7 +9,7 @@ Validar pedido
 Validar Login 
 Validar cadastro 
 
-Levantamos alguns cenários escritos em BDD para facilitar o entendimento de toda equipe, mesmo quem  não possui conhecimento técnico, pois os cenários e fluxos são escritos de forma natural.
+Levantamos alguns cenários especificados em BDD para facilitar o entendimento de toda equipe, mesmo quem  não possui conhecimento técnico, pois os cenários e fluxos são escritos de forma natural.
 Deste cenários um fluxo feliz o mais importante em uma possível regressão esta automatizado.
 ////////////////////////////////////////
 
