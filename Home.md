@@ -1,11 +1,17 @@
 Definimos os cenários mais críticos ,de acordo com impacto na experiencia do usuário,
 Quem utiliza aplicação deve ter a confiabilidade que terá seu pedido atendido, no prazo e com as condições solicitadas, 
-A aplicação deverá atender suas necessidades de forma pratica, ou sej, deve ser um aplicaçãp de facil utilização, sugestiva, que não apresente lentidão e falhas.
- para não frustar a experiencias , de quem define o qualidade, o usuário.
+A aplicação deverá atender suas necessidades de forma pratica, ou seja, deve ser  de fácil utilização, sugestiva, que não apresente lentidão e o minimo possível  falhas.
+ para não frustar a experiencias , porque ele e quem define de fato o é qualidade.
+
+ Abaixo que segue as funcionalidades que julgamos ser priorizadas e passiveis de automação:
 
 Validar pedido
 Validar Login 
-Validar pedidos
+Validar cadastro 
+
+Levantamos alguns cenários escritos em BDD para facilitar o entendimento de toda equipe, mesmo quem  não possui conhecimento técnico, pois os cenários e fluxos são escritos de forma natural.
+Deste cenários um fluxo feliz o mais importante em uma possível regressão esta automatizado.
+////////////////////////////////////////
 
 Utilizado a  ruby por ser uma linguagem não compilada, de simples implementação, e com isso ganhamos agilidades para desenvolver os cenarios de testes
 com utilizei o framework capybara e rspc para testes de api
