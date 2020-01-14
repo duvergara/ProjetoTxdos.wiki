@@ -24,3 +24,6 @@ cucumber -t(@Pedidos)
  Para executar os teste de api
  no terminal utilize o comando  rspes - fd
 
+
+
+
