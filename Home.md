@@ -1,7 +1,7 @@
 Definimos os cenários mais críticos ,de acordo com impacto na experiencia do usuário,
-Quem utiliza aplicação deve ter a confiabilidade que terá seu pedido atendido, no prazo e com as condições solicitadas, 
-A aplicação deverá atender suas necessidades de forma pratica, ou seja, deve ser  de fácil utilização, sugestiva, que não apresente lentidão e o minimo possível  falhas.
- para não frustar a experiencias , porque ele e quem define de fato o é qualidade.
+Quem utiliza aplicação deve ter a confiabilidade que terá sua solicitação atendida no prazo e com as condições solicitadas, 
+A aplicação deverá atender suas necessidades de forma pratica, deve ser  de fácil utilização, sugestiva, que não apresente lentidão e o minimo possível  falhas.
+para não frustar a experiencias , porque ele e quem define de fato o é qualidade.
 
  Abaixo que segue as funcionalidades que julgamos ser priorizadas e passiveis de automação:
 
