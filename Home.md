@@ -1,3 +1,12 @@
+Definimos os cenários mais críticos ,de acordo com impacto na experiencia do usuário,
+Quem utiliza aplicação deve ter a confiabilidade que terá seu pedido atendido, no prazo e com as condições solicitadas, 
+A aplicação deverá atender suas necessidades de forma pratica, ou sej, deve ser um aplicaçãp de facil utilização, sugestiva, que não apresente lentidão e falhas.
+ para não frustar a experiencias , de quem define o qualidade, o usuário.
+
+Validar pedido
+Validar Login 
+Validar pedidos
+
 Utilizado a  ruby por ser uma linguagem não compilada, de simples implementação, e com isso ganhamos agilidades para desenvolver os cenarios de testes
 com utilizei o framework capybara e rspc para testes de api
  para auxiliar na escrita dos bdd utilizamos o cucumber 
